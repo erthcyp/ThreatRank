@@ -102,8 +102,16 @@ def split_port(field):
     return int(number), protocol.lower()
 
 
-def vuln_id(row):
-    """Prefer the first CVE. Fall back to the scanner's own test id.
+def vuln_id(row, cvss_map=None):
+    """Name the fact after the CVE its property comes from. Fall back to the scanner's test id.
+
+    A finding can cite several CVEs, and `cvss_properties` takes the worst case across them.
+    The fact used to be named after the first CVE regardless, so a finding whose first CVE is
+    a denial of service (CVE-2006-20001, availability only) but whose second grants code
+    execution was drawn as if the denial of service led to the goal. A reviewer read the
+    figure exactly that way. The id is now the CVE whose own vector yields the emitted
+    (range, consequence); failing that, the one that yields the consequence, since that is
+    what derives execCode. Only the name changes: the property and the graph do not.
 
     The fallback is the whole point: a finding with no CVE still gets an identity, so
     it still becomes a node. MulVAL never interprets this string, it only joins on it.
@@ -116,9 +124,28 @@ def vuln_id(row):
     """
     cves = [c for c in (row.get("cves") or "").split(";") if c]
     if cves:
-        return cves[0], True
+        return (source_cve(row, cvss_map) or cves[0]), True
     oid = row.get("nvt_oid") or ""
     return (f"oid_{oid}" if oid else "unknown"), False
+
+
+def source_cve(row, cvss_map):
+    """The CVE whose published vector supplies the finding's (range, consequence), or None."""
+    if not cvss_map:
+        return None
+    cves = [c.strip() for c in (row.get("cves") or "").split(";")
+            if c.strip().startswith("CVE-")]
+    rng, cons = cvss_properties(row, cvss_map)
+    if not cons:
+        return None
+    own = {c: cvss_properties({"cves": c}, cvss_map) for c in cves}
+    for c in cves:
+        if own[c] == (rng, cons):
+            return c
+    for c in cves:
+        if own[c][1] == cons:
+            return c
+    return None
 
 
 # Used where NVD publishes no vector for any of a finding's CVEs, and where a finding
@@ -321,7 +348,7 @@ def main():
         port_field = row.get("port", "")
         port, protocol = split_port(port_field)
 
-        vid, from_cve = vuln_id(row)
+        vid, from_cve = vuln_id(row, cvss_map)
 
         if port is None:
             # Host-level finding: no listening port to reach it through.

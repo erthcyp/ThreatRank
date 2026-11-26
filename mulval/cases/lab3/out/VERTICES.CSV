@@ -15,155 +15,155 @@
 15,"hacl(internet,vmWeb,tcp,80)","LEAF",1
 16,"attackerLocated(internet)","LEAF",1
 17,"networkServiceInfo(vmWeb,httpd,tcp,80,'www-data')","LEAF",1
-18,"vulExists(vmWeb,'CVE-2006-20001',httpd,remoteExploit,privEscalation)","LEAF",1
+18,"vulExists(vmWeb,'CVE-2009-2432',httpd,remoteExploit,privEscalation)","LEAF",1
 19,"RULE 2 (remote exploit of a server program)","AND",0
-20,"vulExists(vmWeb,'CVE-2009-2432',httpd,remoteExploit,privEscalation)","LEAF",1
+20,"vulExists(vmWeb,'CVE-2012-6707',httpd,remoteExploit,privEscalation)","LEAF",1
 21,"RULE 2 (remote exploit of a server program)","AND",0
-22,"vulExists(vmWeb,'CVE-2012-6707',httpd,remoteExploit,privEscalation)","LEAF",1
+22,"vulExists(vmWeb,'CVE-2013-5704',httpd,remoteExploit,privEscalation)","LEAF",1
 23,"RULE 2 (remote exploit of a server program)","AND",0
-24,"vulExists(vmWeb,'CVE-2013-5704',httpd,remoteExploit,privEscalation)","LEAF",1
+24,"vulExists(vmWeb,'CVE-2014-8109',httpd,remoteExploit,privEscalation)","LEAF",1
 25,"RULE 2 (remote exploit of a server program)","AND",0
-26,"vulExists(vmWeb,'CVE-2014-8109',httpd,remoteExploit,privEscalation)","LEAF",1
+26,"vulExists(vmWeb,'CVE-2015-3185',httpd,remoteExploit,privEscalation)","LEAF",1
 27,"RULE 2 (remote exploit of a server program)","AND",0
-28,"vulExists(vmWeb,'CVE-2015-3185',httpd,remoteExploit,privEscalation)","LEAF",1
+28,"vulExists(vmWeb,'CVE-2016-0736',httpd,remoteExploit,privEscalation)","LEAF",1
 29,"RULE 2 (remote exploit of a server program)","AND",0
-30,"vulExists(vmWeb,'CVE-2016-0736',httpd,remoteExploit,privEscalation)","LEAF",1
+30,"vulExists(vmWeb,'CVE-2016-10166',httpd,remoteExploit,privEscalation)","LEAF",1
 31,"RULE 2 (remote exploit of a server program)","AND",0
-32,"vulExists(vmWeb,'CVE-2016-10166',httpd,remoteExploit,privEscalation)","LEAF",1
+32,"vulExists(vmWeb,'CVE-2016-5387',httpd,remoteExploit,privEscalation)","LEAF",1
 33,"RULE 2 (remote exploit of a server program)","AND",0
-34,"vulExists(vmWeb,'CVE-2016-5387',httpd,remoteExploit,privEscalation)","LEAF",1
+34,"vulExists(vmWeb,'CVE-2016-7480',httpd,remoteExploit,privEscalation)","LEAF",1
 35,"RULE 2 (remote exploit of a server program)","AND",0
-36,"vulExists(vmWeb,'CVE-2016-7480',httpd,remoteExploit,privEscalation)","LEAF",1
+36,"vulExists(vmWeb,'CVE-2016-8743',httpd,remoteExploit,privEscalation)","LEAF",1
 37,"RULE 2 (remote exploit of a server program)","AND",0
-38,"vulExists(vmWeb,'CVE-2016-8743',httpd,remoteExploit,privEscalation)","LEAF",1
+38,"vulExists(vmWeb,'CVE-2017-1000600',httpd,remoteExploit,privEscalation)","LEAF",1
 39,"RULE 2 (remote exploit of a server program)","AND",0
-40,"vulExists(vmWeb,'CVE-2016-9263',httpd,remoteExploit,privEscalation)","LEAF",1
+40,"vulExists(vmWeb,'CVE-2017-14719',httpd,remoteExploit,privEscalation)","LEAF",1
 41,"RULE 2 (remote exploit of a server program)","AND",0
-42,"vulExists(vmWeb,'CVE-2017-14718',httpd,remoteExploit,privEscalation)","LEAF",1
+42,"vulExists(vmWeb,'CVE-2017-16510',httpd,remoteExploit,privEscalation)","LEAF",1
 43,"RULE 2 (remote exploit of a server program)","AND",0
-44,"vulExists(vmWeb,'CVE-2017-16510',httpd,remoteExploit,privEscalation)","LEAF",1
+44,"vulExists(vmWeb,'CVE-2017-16642',httpd,remoteExploit,privEscalation)","LEAF",1
 45,"RULE 2 (remote exploit of a server program)","AND",0
-46,"vulExists(vmWeb,'CVE-2017-16642',httpd,remoteExploit,privEscalation)","LEAF",1
+46,"vulExists(vmWeb,'CVE-2017-17091',httpd,remoteExploit,privEscalation)","LEAF",1
 47,"RULE 2 (remote exploit of a server program)","AND",0
-48,"vulExists(vmWeb,'CVE-2017-17091',httpd,remoteExploit,privEscalation)","LEAF",1
+48,"vulExists(vmWeb,'CVE-2017-5493',httpd,remoteExploit,privEscalation)","LEAF",1
 49,"RULE 2 (remote exploit of a server program)","AND",0
-50,"vulExists(vmWeb,'CVE-2017-5493',httpd,remoteExploit,privEscalation)","LEAF",1
+50,"vulExists(vmWeb,'CVE-2017-5610',httpd,remoteExploit,privEscalation)","LEAF",1
 51,"RULE 2 (remote exploit of a server program)","AND",0
-52,"vulExists(vmWeb,'CVE-2017-5610',httpd,remoteExploit,privEscalation)","LEAF",1
+52,"vulExists(vmWeb,'CVE-2017-6514',httpd,remoteExploit,privEscalation)","LEAF",1
 53,"RULE 2 (remote exploit of a server program)","AND",0
-54,"vulExists(vmWeb,'CVE-2017-6514',httpd,remoteExploit,privEscalation)","LEAF",1
+54,"vulExists(vmWeb,'CVE-2017-6816',httpd,remoteExploit,privEscalation)","LEAF",1
 55,"RULE 2 (remote exploit of a server program)","AND",0
-56,"vulExists(vmWeb,'CVE-2017-6804',httpd,remoteExploit,privEscalation)","LEAF",1
+56,"vulExists(vmWeb,'CVE-2017-7189',httpd,remoteExploit,privEscalation)","LEAF",1
 57,"RULE 2 (remote exploit of a server program)","AND",0
-58,"vulExists(vmWeb,'CVE-2017-7189',httpd,remoteExploit,privEscalation)","LEAF",1
+58,"vulExists(vmWeb,'CVE-2017-7679',httpd,remoteExploit,privEscalation)","LEAF",1
 59,"RULE 2 (remote exploit of a server program)","AND",0
-60,"vulExists(vmWeb,'CVE-2017-7679',httpd,remoteExploit,privEscalation)","LEAF",1
+60,"vulExists(vmWeb,'CVE-2017-8295',httpd,remoteExploit,privEscalation)","LEAF",1
 61,"RULE 2 (remote exploit of a server program)","AND",0
-62,"vulExists(vmWeb,'CVE-2017-7890',httpd,remoteExploit,privEscalation)","LEAF",1
+62,"vulExists(vmWeb,'CVE-2017-8923',httpd,remoteExploit,privEscalation)","LEAF",1
 63,"RULE 2 (remote exploit of a server program)","AND",0
-64,"vulExists(vmWeb,'CVE-2017-8295',httpd,remoteExploit,privEscalation)","LEAF",1
+64,"vulExists(vmWeb,'CVE-2017-9062',httpd,remoteExploit,privEscalation)","LEAF",1
 65,"RULE 2 (remote exploit of a server program)","AND",0
-66,"vulExists(vmWeb,'CVE-2017-8923',httpd,remoteExploit,privEscalation)","LEAF",1
+66,"vulExists(vmWeb,'CVE-2017-9224',httpd,remoteExploit,privEscalation)","LEAF",1
 67,"RULE 2 (remote exploit of a server program)","AND",0
-68,"vulExists(vmWeb,'CVE-2017-9061',httpd,remoteExploit,privEscalation)","LEAF",1
+68,"vulExists(vmWeb,'CVE-2017-9788',httpd,remoteExploit,privEscalation)","LEAF",1
 69,"RULE 2 (remote exploit of a server program)","AND",0
-70,"vulExists(vmWeb,'CVE-2017-9788',httpd,remoteExploit,privEscalation)","LEAF",1
+70,"vulExists(vmWeb,'CVE-2017-9798',httpd,remoteExploit,privEscalation)","LEAF",1
 71,"RULE 2 (remote exploit of a server program)","AND",0
-72,"vulExists(vmWeb,'CVE-2017-9798',httpd,remoteExploit,privEscalation)","LEAF",1
+72,"vulExists(vmWeb,'CVE-2018-10547',httpd,remoteExploit,privEscalation)","LEAF",1
 73,"RULE 2 (remote exploit of a server program)","AND",0
-74,"vulExists(vmWeb,'CVE-2018-10546',httpd,remoteExploit,privEscalation)","LEAF",1
+74,"vulExists(vmWeb,'CVE-2018-12895',httpd,remoteExploit,privEscalation)","LEAF",1
 75,"RULE 2 (remote exploit of a server program)","AND",0
-76,"vulExists(vmWeb,'CVE-2018-12895',httpd,remoteExploit,privEscalation)","LEAF",1
+76,"vulExists(vmWeb,'CVE-2018-1312',httpd,remoteExploit,privEscalation)","LEAF",1
 77,"RULE 2 (remote exploit of a server program)","AND",0
-78,"vulExists(vmWeb,'CVE-2018-1312',httpd,remoteExploit,privEscalation)","LEAF",1
+78,"vulExists(vmWeb,'CVE-2018-14028',httpd,remoteExploit,privEscalation)","LEAF",1
 79,"RULE 2 (remote exploit of a server program)","AND",0
-80,"vulExists(vmWeb,'CVE-2018-14028',httpd,remoteExploit,privEscalation)","LEAF",1
+80,"vulExists(vmWeb,'CVE-2018-15132',httpd,remoteExploit,privEscalation)","LEAF",1
 81,"RULE 2 (remote exploit of a server program)","AND",0
-82,"vulExists(vmWeb,'CVE-2018-14851',httpd,remoteExploit,privEscalation)","LEAF",1
+82,"vulExists(vmWeb,'CVE-2018-17199',httpd,remoteExploit,privEscalation)","LEAF",1
 83,"RULE 2 (remote exploit of a server program)","AND",0
-84,"vulExists(vmWeb,'CVE-2018-17199',httpd,remoteExploit,privEscalation)","LEAF",1
+84,"vulExists(vmWeb,'CVE-2018-19518',httpd,remoteExploit,privEscalation)","LEAF",1
 85,"RULE 2 (remote exploit of a server program)","AND",0
-86,"vulExists(vmWeb,'CVE-2018-19296',httpd,remoteExploit,privEscalation)","LEAF",1
+86,"vulExists(vmWeb,'CVE-2018-20147',httpd,remoteExploit,privEscalation)","LEAF",1
 87,"RULE 2 (remote exploit of a server program)","AND",0
-88,"vulExists(vmWeb,'CVE-2018-19395',httpd,remoteExploit,privEscalation)","LEAF",1
+88,"vulExists(vmWeb,'CVE-2018-7584',httpd,remoteExploit,privEscalation)","LEAF",1
 89,"RULE 2 (remote exploit of a server program)","AND",0
-90,"vulExists(vmWeb,'CVE-2018-20147',httpd,remoteExploit,privEscalation)","LEAF",1
+90,"vulExists(vmWeb,'CVE-2019-0217',httpd,remoteExploit,privEscalation)","LEAF",1
 91,"RULE 2 (remote exploit of a server program)","AND",0
-92,"vulExists(vmWeb,'CVE-2018-7584',httpd,remoteExploit,privEscalation)","LEAF",1
+92,"vulExists(vmWeb,'CVE-2019-0220',httpd,remoteExploit,privEscalation)","LEAF",1
 93,"RULE 2 (remote exploit of a server program)","AND",0
-94,"vulExists(vmWeb,'CVE-2019-0217',httpd,remoteExploit,privEscalation)","LEAF",1
+94,"vulExists(vmWeb,'CVE-2019-11043',httpd,remoteExploit,privEscalation)","LEAF",1
 95,"RULE 2 (remote exploit of a server program)","AND",0
-96,"vulExists(vmWeb,'CVE-2019-0220',httpd,remoteExploit,privEscalation)","LEAF",1
+96,"vulExists(vmWeb,'CVE-2019-11045',httpd,remoteExploit,privEscalation)","LEAF",1
 97,"RULE 2 (remote exploit of a server program)","AND",0
-98,"vulExists(vmWeb,'CVE-2019-11043',httpd,remoteExploit,privEscalation)","LEAF",1
+98,"vulExists(vmWeb,'CVE-2019-13224',httpd,remoteExploit,privEscalation)","LEAF",1
 99,"RULE 2 (remote exploit of a server program)","AND",0
-100,"vulExists(vmWeb,'CVE-2019-11045',httpd,remoteExploit,privEscalation)","LEAF",1
+100,"vulExists(vmWeb,'CVE-2019-17567',httpd,remoteExploit,privEscalation)","LEAF",1
 101,"RULE 2 (remote exploit of a server program)","AND",0
-102,"vulExists(vmWeb,'CVE-2019-13224',httpd,remoteExploit,privEscalation)","LEAF",1
+102,"vulExists(vmWeb,'CVE-2019-17669',httpd,remoteExploit,privEscalation)","LEAF",1
 103,"RULE 2 (remote exploit of a server program)","AND",0
-104,"vulExists(vmWeb,'CVE-2019-16773',httpd,remoteExploit,privEscalation)","LEAF",1
+104,"vulExists(vmWeb,'CVE-2019-20041',httpd,remoteExploit,privEscalation)","LEAF",1
 105,"RULE 2 (remote exploit of a server program)","AND",0
-106,"vulExists(vmWeb,'CVE-2019-17567',httpd,remoteExploit,privEscalation)","LEAF",1
+106,"vulExists(vmWeb,'CVE-2019-8942',httpd,remoteExploit,privEscalation)","LEAF",1
 107,"RULE 2 (remote exploit of a server program)","AND",0
-108,"vulExists(vmWeb,'CVE-2019-17669',httpd,remoteExploit,privEscalation)","LEAF",1
+108,"vulExists(vmWeb,'CVE-2019-8943',httpd,remoteExploit,privEscalation)","LEAF",1
 109,"RULE 2 (remote exploit of a server program)","AND",0
-110,"vulExists(vmWeb,'CVE-2019-8942',httpd,remoteExploit,privEscalation)","LEAF",1
+110,"vulExists(vmWeb,'CVE-2020-11985',httpd,remoteExploit,privEscalation)","LEAF",1
 111,"RULE 2 (remote exploit of a server program)","AND",0
-112,"vulExists(vmWeb,'CVE-2019-8943',httpd,remoteExploit,privEscalation)","LEAF",1
+112,"vulExists(vmWeb,'CVE-2020-1934',httpd,remoteExploit,privEscalation)","LEAF",1
 113,"RULE 2 (remote exploit of a server program)","AND",0
-114,"vulExists(vmWeb,'CVE-2020-11985',httpd,remoteExploit,privEscalation)","LEAF",1
+114,"vulExists(vmWeb,'CVE-2020-28032',httpd,remoteExploit,privEscalation)","LEAF",1
 115,"RULE 2 (remote exploit of a server program)","AND",0
-116,"vulExists(vmWeb,'CVE-2020-1927',httpd,remoteExploit,privEscalation)","LEAF",1
+116,"vulExists(vmWeb,'CVE-2020-35452',httpd,remoteExploit,privEscalation)","LEAF",1
 117,"RULE 2 (remote exploit of a server program)","AND",0
-118,"vulExists(vmWeb,'CVE-2020-28032',httpd,remoteExploit,privEscalation)","LEAF",1
+118,"vulExists(vmWeb,'CVE-2020-36326',httpd,remoteExploit,privEscalation)","LEAF",1
 119,"RULE 2 (remote exploit of a server program)","AND",0
-120,"vulExists(vmWeb,'CVE-2020-35452',httpd,remoteExploit,privEscalation)","LEAF",1
+120,"vulExists(vmWeb,'CVE-2020-4050',httpd,remoteExploit,privEscalation)","LEAF",1
 121,"RULE 2 (remote exploit of a server program)","AND",0
-122,"vulExists(vmWeb,'CVE-2020-4047',httpd,remoteExploit,privEscalation)","LEAF",1
+122,"vulExists(vmWeb,'CVE-2020-7059',httpd,remoteExploit,privEscalation)","LEAF",1
 123,"RULE 2 (remote exploit of a server program)","AND",0
-124,"vulExists(vmWeb,'CVE-2020-7059',httpd,remoteExploit,privEscalation)","LEAF",1
+124,"vulExists(vmWeb,'CVE-2020-7063',httpd,remoteExploit,privEscalation)","LEAF",1
 125,"RULE 2 (remote exploit of a server program)","AND",0
-126,"vulExists(vmWeb,'CVE-2020-7062',httpd,remoteExploit,privEscalation)","LEAF",1
+126,"vulExists(vmWeb,'CVE-2020-7064',httpd,remoteExploit,privEscalation)","LEAF",1
 127,"RULE 2 (remote exploit of a server program)","AND",0
-128,"vulExists(vmWeb,'CVE-2020-7064',httpd,remoteExploit,privEscalation)","LEAF",1
+128,"vulExists(vmWeb,'CVE-2020-7067',httpd,remoteExploit,privEscalation)","LEAF",1
 129,"RULE 2 (remote exploit of a server program)","AND",0
-130,"vulExists(vmWeb,'CVE-2020-7067',httpd,remoteExploit,privEscalation)","LEAF",1
+130,"vulExists(vmWeb,'CVE-2020-7068',httpd,remoteExploit,privEscalation)","LEAF",1
 131,"RULE 2 (remote exploit of a server program)","AND",0
-132,"vulExists(vmWeb,'CVE-2020-7068',httpd,remoteExploit,privEscalation)","LEAF",1
+132,"vulExists(vmWeb,'CVE-2020-7071',httpd,remoteExploit,privEscalation)","LEAF",1
 133,"RULE 2 (remote exploit of a server program)","AND",0
-134,"vulExists(vmWeb,'CVE-2020-7071',httpd,remoteExploit,privEscalation)","LEAF",1
+134,"vulExists(vmWeb,'CVE-2021-20083',httpd,remoteExploit,privEscalation)","LEAF",1
 135,"RULE 2 (remote exploit of a server program)","AND",0
-136,"vulExists(vmWeb,'CVE-2021-20083',httpd,remoteExploit,privEscalation)","LEAF",1
+136,"vulExists(vmWeb,'CVE-2021-21707',httpd,remoteExploit,privEscalation)","LEAF",1
 137,"RULE 2 (remote exploit of a server program)","AND",0
-138,"vulExists(vmWeb,'CVE-2021-21707',httpd,remoteExploit,privEscalation)","LEAF",1
+138,"vulExists(vmWeb,'CVE-2021-21708',httpd,remoteExploit,privEscalation)","LEAF",1
 139,"RULE 2 (remote exploit of a server program)","AND",0
-140,"vulExists(vmWeb,'CVE-2021-21708',httpd,remoteExploit,privEscalation)","LEAF",1
+140,"vulExists(vmWeb,'CVE-2021-29447',httpd,remoteExploit,privEscalation)","LEAF",1
 141,"RULE 2 (remote exploit of a server program)","AND",0
-142,"vulExists(vmWeb,'CVE-2021-29447',httpd,remoteExploit,privEscalation)","LEAF",1
+142,"vulExists(vmWeb,'CVE-2021-39275',httpd,remoteExploit,privEscalation)","LEAF",1
 143,"RULE 2 (remote exploit of a server program)","AND",0
-144,"vulExists(vmWeb,'CVE-2021-34798',httpd,remoteExploit,privEscalation)","LEAF",1
+144,"vulExists(vmWeb,'CVE-2021-44223',httpd,remoteExploit,privEscalation)","LEAF",1
 145,"RULE 2 (remote exploit of a server program)","AND",0
-146,"vulExists(vmWeb,'CVE-2021-44223',httpd,remoteExploit,privEscalation)","LEAF",1
+146,"vulExists(vmWeb,'CVE-2021-44224',httpd,remoteExploit,privEscalation)","LEAF",1
 147,"RULE 2 (remote exploit of a server program)","AND",0
-148,"vulExists(vmWeb,'CVE-2021-44224',httpd,remoteExploit,privEscalation)","LEAF",1
+148,"vulExists(vmWeb,'CVE-2021-44790',httpd,remoteExploit,privEscalation)","LEAF",1
 149,"RULE 2 (remote exploit of a server program)","AND",0
-150,"vulExists(vmWeb,'CVE-2021-44790',httpd,remoteExploit,privEscalation)","LEAF",1
+150,"vulExists(vmWeb,'CVE-2022-21661',httpd,remoteExploit,privEscalation)","LEAF",1
 151,"RULE 2 (remote exploit of a server program)","AND",0
-152,"vulExists(vmWeb,'CVE-2022-21661',httpd,remoteExploit,privEscalation)","LEAF",1
+152,"vulExists(vmWeb,'CVE-2022-22720',httpd,remoteExploit,privEscalation)","LEAF",1
 153,"RULE 2 (remote exploit of a server program)","AND",0
-154,"vulExists(vmWeb,'CVE-2022-22719',httpd,remoteExploit,privEscalation)","LEAF",1
+154,"vulExists(vmWeb,'CVE-2022-26377',httpd,remoteExploit,privEscalation)","LEAF",1
 155,"RULE 2 (remote exploit of a server program)","AND",0
-156,"vulExists(vmWeb,'CVE-2022-26377',httpd,remoteExploit,privEscalation)","LEAF",1
+156,"vulExists(vmWeb,'CVE-2022-31625',httpd,remoteExploit,privEscalation)","LEAF",1
 157,"RULE 2 (remote exploit of a server program)","AND",0
-158,"vulExists(vmWeb,'CVE-2022-31625',httpd,remoteExploit,privEscalation)","LEAF",1
+158,"vulExists(vmWeb,'CVE-2022-31630',httpd,remoteExploit,privEscalation)","LEAF",1
 159,"RULE 2 (remote exploit of a server program)","AND",0
-160,"vulExists(vmWeb,'CVE-2022-31630',httpd,remoteExploit,privEscalation)","LEAF",1
+160,"vulExists(vmWeb,'CVE-2022-31631',httpd,remoteExploit,privEscalation)","LEAF",1
 161,"RULE 2 (remote exploit of a server program)","AND",0
-162,"vulExists(vmWeb,'CVE-2022-31631',httpd,remoteExploit,privEscalation)","LEAF",1
+162,"vulExists(vmWeb,'CVE-2022-3590',httpd,remoteExploit,privEscalation)","LEAF",1
 163,"RULE 2 (remote exploit of a server program)","AND",0
-164,"vulExists(vmWeb,'CVE-2022-3590',httpd,remoteExploit,privEscalation)","LEAF",1
+164,"vulExists(vmWeb,'CVE-2022-36760',httpd,remoteExploit,privEscalation)","LEAF",1
 165,"RULE 2 (remote exploit of a server program)","AND",0
-166,"vulExists(vmWeb,'CVE-2022-43497',httpd,remoteExploit,privEscalation)","LEAF",1
+166,"vulExists(vmWeb,'CVE-2022-43504',httpd,remoteExploit,privEscalation)","LEAF",1
 167,"RULE 2 (remote exploit of a server program)","AND",0
 168,"vulExists(vmWeb,'CVE-2022-4973',httpd,remoteExploit,privEscalation)","LEAF",1
 169,"RULE 2 (remote exploit of a server program)","AND",0
@@ -173,11 +173,11 @@
 173,"RULE 2 (remote exploit of a server program)","AND",0
 174,"vulExists(vmWeb,'CVE-2023-2745',httpd,remoteExploit,privEscalation)","LEAF",1
 175,"RULE 2 (remote exploit of a server program)","AND",0
-176,"vulExists(vmWeb,'CVE-2023-38000',httpd,remoteExploit,privEscalation)","LEAF",1
+176,"vulExists(vmWeb,'CVE-2023-3823',httpd,remoteExploit,privEscalation)","LEAF",1
 177,"RULE 2 (remote exploit of a server program)","AND",0
-178,"vulExists(vmWeb,'CVE-2023-3823',httpd,remoteExploit,privEscalation)","LEAF",1
+178,"vulExists(vmWeb,'CVE-2023-38709',httpd,remoteExploit,privEscalation)","LEAF",1
 179,"RULE 2 (remote exploit of a server program)","AND",0
-180,"vulExists(vmWeb,'CVE-2023-38709',httpd,remoteExploit,privEscalation)","LEAF",1
+180,"vulExists(vmWeb,'CVE-2023-39999',httpd,remoteExploit,privEscalation)","LEAF",1
 181,"RULE 2 (remote exploit of a server program)","AND",0
 182,"vulExists(vmWeb,'CVE-2023-5692',httpd,remoteExploit,privEscalation)","LEAF",1
 183,"RULE 2 (remote exploit of a server program)","AND",0
@@ -239,35 +239,35 @@
 239,"RULE 1 (local exploit)","AND",0
 240,"vulExists(vmWeb,'oid_1.3.6.1.4.1.25623.1.0.80091',ubuntu,localExploit,privEscalation)","LEAF",1
 241,"networkServiceInfo(vmApp,httpd,tcp,80,daemon)","LEAF",1
-242,"vulExists(vmApp,'CVE-2006-20001',httpd,remoteExploit,privEscalation)","LEAF",1
+242,"vulExists(vmApp,'CVE-2018-1312',httpd,remoteExploit,privEscalation)","LEAF",1
 243,"RULE 2 (remote exploit of a server program)","AND",0
-244,"vulExists(vmApp,'CVE-2018-1312',httpd,remoteExploit,privEscalation)","LEAF",1
+244,"vulExists(vmApp,'CVE-2018-17199',httpd,remoteExploit,privEscalation)","LEAF",1
 245,"RULE 2 (remote exploit of a server program)","AND",0
-246,"vulExists(vmApp,'CVE-2018-17199',httpd,remoteExploit,privEscalation)","LEAF",1
+246,"vulExists(vmApp,'CVE-2019-0217',httpd,remoteExploit,privEscalation)","LEAF",1
 247,"RULE 2 (remote exploit of a server program)","AND",0
-248,"vulExists(vmApp,'CVE-2019-0217',httpd,remoteExploit,privEscalation)","LEAF",1
+248,"vulExists(vmApp,'CVE-2019-0220',httpd,remoteExploit,privEscalation)","LEAF",1
 249,"RULE 2 (remote exploit of a server program)","AND",0
-250,"vulExists(vmApp,'CVE-2019-0220',httpd,remoteExploit,privEscalation)","LEAF",1
+250,"vulExists(vmApp,'CVE-2019-10082',httpd,remoteExploit,privEscalation)","LEAF",1
 251,"RULE 2 (remote exploit of a server program)","AND",0
-252,"vulExists(vmApp,'CVE-2019-10082',httpd,remoteExploit,privEscalation)","LEAF",1
+252,"vulExists(vmApp,'CVE-2019-17567',httpd,remoteExploit,privEscalation)","LEAF",1
 253,"RULE 2 (remote exploit of a server program)","AND",0
-254,"vulExists(vmApp,'CVE-2019-17567',httpd,remoteExploit,privEscalation)","LEAF",1
+254,"vulExists(vmApp,'CVE-2020-1934',httpd,remoteExploit,privEscalation)","LEAF",1
 255,"RULE 2 (remote exploit of a server program)","AND",0
-256,"vulExists(vmApp,'CVE-2020-1927',httpd,remoteExploit,privEscalation)","LEAF",1
+256,"vulExists(vmApp,'CVE-2020-35452',httpd,remoteExploit,privEscalation)","LEAF",1
 257,"RULE 2 (remote exploit of a server program)","AND",0
-258,"vulExists(vmApp,'CVE-2020-35452',httpd,remoteExploit,privEscalation)","LEAF",1
+258,"vulExists(vmApp,'CVE-2021-33193',httpd,remoteExploit,privEscalation)","LEAF",1
 259,"RULE 2 (remote exploit of a server program)","AND",0
-260,"vulExists(vmApp,'CVE-2021-33193',httpd,remoteExploit,privEscalation)","LEAF",1
+260,"vulExists(vmApp,'CVE-2021-39275',httpd,remoteExploit,privEscalation)","LEAF",1
 261,"RULE 2 (remote exploit of a server program)","AND",0
-262,"vulExists(vmApp,'CVE-2021-34798',httpd,remoteExploit,privEscalation)","LEAF",1
+262,"vulExists(vmApp,'CVE-2021-44224',httpd,remoteExploit,privEscalation)","LEAF",1
 263,"RULE 2 (remote exploit of a server program)","AND",0
-264,"vulExists(vmApp,'CVE-2021-44224',httpd,remoteExploit,privEscalation)","LEAF",1
+264,"vulExists(vmApp,'CVE-2021-44790',httpd,remoteExploit,privEscalation)","LEAF",1
 265,"RULE 2 (remote exploit of a server program)","AND",0
-266,"vulExists(vmApp,'CVE-2021-44790',httpd,remoteExploit,privEscalation)","LEAF",1
+266,"vulExists(vmApp,'CVE-2022-22720',httpd,remoteExploit,privEscalation)","LEAF",1
 267,"RULE 2 (remote exploit of a server program)","AND",0
-268,"vulExists(vmApp,'CVE-2022-22719',httpd,remoteExploit,privEscalation)","LEAF",1
+268,"vulExists(vmApp,'CVE-2022-26377',httpd,remoteExploit,privEscalation)","LEAF",1
 269,"RULE 2 (remote exploit of a server program)","AND",0
-270,"vulExists(vmApp,'CVE-2022-26377',httpd,remoteExploit,privEscalation)","LEAF",1
+270,"vulExists(vmApp,'CVE-2022-36760',httpd,remoteExploit,privEscalation)","LEAF",1
 271,"RULE 2 (remote exploit of a server program)","AND",0
 272,"vulExists(vmApp,'CVE-2023-25690',httpd,remoteExploit,privEscalation)","LEAF",1
 273,"RULE 2 (remote exploit of a server program)","AND",0
@@ -295,7 +295,7 @@
 295,"RULE 2 (remote exploit of a server program)","AND",0
 296,"vulExists(vmDb,'CVE-2018-3123',mysqld,remoteExploit,privEscalation)","LEAF",1
 297,"RULE 2 (remote exploit of a server program)","AND",0
-298,"vulExists(vmDb,'CVE-2019-1547',mysqld,remoteExploit,privEscalation)","LEAF",1
+298,"vulExists(vmDb,'CVE-2019-1549',mysqld,remoteExploit,privEscalation)","LEAF",1
 299,"RULE 2 (remote exploit of a server program)","AND",0
 300,"vulExists(vmDb,'CVE-2019-1559',mysqld,remoteExploit,privEscalation)","LEAF",1
 301,"RULE 2 (remote exploit of a server program)","AND",0
@@ -303,13 +303,13 @@
 303,"RULE 2 (remote exploit of a server program)","AND",0
 304,"vulExists(vmDb,'CVE-2019-2730',mysqld,remoteExploit,privEscalation)","LEAF",1
 305,"RULE 2 (remote exploit of a server program)","AND",0
-306,"vulExists(vmDb,'CVE-2019-2739',mysqld,remoteExploit,privEscalation)","LEAF",1
+306,"vulExists(vmDb,'CVE-2019-2819',mysqld,remoteExploit,privEscalation)","LEAF",1
 307,"RULE 2 (remote exploit of a server program)","AND",0
-308,"vulExists(vmDb,'CVE-2019-2922',mysqld,remoteExploit,privEscalation)","LEAF",1
+308,"vulExists(vmDb,'CVE-2019-2911',mysqld,remoteExploit,privEscalation)","LEAF",1
 309,"RULE 2 (remote exploit of a server program)","AND",0
-310,"vulExists(vmDb,'CVE-2019-2974',mysqld,remoteExploit,privEscalation)","LEAF",1
+310,"vulExists(vmDb,'CVE-2019-2922',mysqld,remoteExploit,privEscalation)","LEAF",1
 311,"RULE 2 (remote exploit of a server program)","AND",0
-312,"vulExists(vmDb,'CVE-2020-1967',mysqld,remoteExploit,privEscalation)","LEAF",1
+312,"vulExists(vmDb,'CVE-2020-14559',mysqld,remoteExploit,privEscalation)","LEAF",1
 313,"RULE 2 (remote exploit of a server program)","AND",0
 314,"vulExists(vmDb,'CVE-2021-2144',mysqld,remoteExploit,privEscalation)","LEAF",1
 315,"RULE 2 (remote exploit of a server program)","AND",0
@@ -317,15 +317,15 @@
 317,"RULE 2 (remote exploit of a server program)","AND",0
 318,"vulExists(vmDb,'CVE-2021-22946',mysqld,remoteExploit,privEscalation)","LEAF",1
 319,"RULE 2 (remote exploit of a server program)","AND",0
-320,"vulExists(vmDb,'CVE-2021-3449',mysqld,remoteExploit,privEscalation)","LEAF",1
+320,"vulExists(vmDb,'CVE-2021-3450',mysqld,remoteExploit,privEscalation)","LEAF",1
 321,"RULE 2 (remote exploit of a server program)","AND",0
 322,"vulExists(vmDb,'CVE-2021-3711',mysqld,remoteExploit,privEscalation)","LEAF",1
 323,"RULE 2 (remote exploit of a server program)","AND",0
-324,"vulExists(vmDb,'CVE-2022-0778',mysqld,remoteExploit,privEscalation)","LEAF",1
+324,"vulExists(vmDb,'CVE-2022-1292',mysqld,remoteExploit,privEscalation)","LEAF",1
 325,"RULE 2 (remote exploit of a server program)","AND",0
-326,"vulExists(vmDb,'CVE-2022-1292',mysqld,remoteExploit,privEscalation)","LEAF",1
+326,"vulExists(vmDb,'CVE-2022-2097',mysqld,remoteExploit,privEscalation)","LEAF",1
 327,"RULE 2 (remote exploit of a server program)","AND",0
-328,"vulExists(vmDb,'CVE-2022-2097',mysqld,remoteExploit,privEscalation)","LEAF",1
+328,"vulExists(vmDb,'CVE-2022-21460',mysqld,remoteExploit,privEscalation)","LEAF",1
 329,"RULE 2 (remote exploit of a server program)","AND",0
 330,"vulExists(vmDb,'CVE-2022-21589',mysqld,remoteExploit,privEscalation)","LEAF",1
 331,"RULE 2 (remote exploit of a server program)","AND",0
@@ -335,17 +335,17 @@
 335,"RULE 2 (remote exploit of a server program)","AND",0
 336,"vulExists(vmDb,'CVE-2022-37434',mysqld,remoteExploit,privEscalation)","LEAF",1
 337,"RULE 2 (remote exploit of a server program)","AND",0
-338,"vulExists(vmDb,'CVE-2023-0215',mysqld,remoteExploit,privEscalation)","LEAF",1
+338,"vulExists(vmDb,'CVE-2022-43551',mysqld,remoteExploit,privEscalation)","LEAF",1
 339,"RULE 2 (remote exploit of a server program)","AND",0
-340,"vulExists(vmDb,'CVE-2023-22053',mysqld,remoteExploit,privEscalation)","LEAF",1
+340,"vulExists(vmDb,'CVE-2023-0465',mysqld,remoteExploit,privEscalation)","LEAF",1
 341,"RULE 2 (remote exploit of a server program)","AND",0
-342,"vulExists(vmDb,'CVE-2023-2650',mysqld,remoteExploit,privEscalation)","LEAF",1
+342,"vulExists(vmDb,'CVE-2023-22053',mysqld,remoteExploit,privEscalation)","LEAF",1
 343,"RULE 2 (remote exploit of a server program)","AND",0
 344,"vulExists(vmDb,'CVE-2023-38545',mysqld,remoteExploit,privEscalation)","LEAF",1
 345,"RULE 2 (remote exploit of a server program)","AND",0
 346,"vulExists(vmDb,'CVE-2024-5535',mysqld,remoteExploit,privEscalation)","LEAF",1
 347,"RULE 2 (remote exploit of a server program)","AND",0
-348,"vulExists(vmDb,'CVE-2025-21577',mysqld,remoteExploit,privEscalation)","LEAF",1
+348,"vulExists(vmDb,'CVE-2025-30693',mysqld,remoteExploit,privEscalation)","LEAF",1
 349,"RULE 2 (remote exploit of a server program)","AND",0
 350,"vulExists(vmDb,'CVE-2025-53054',mysqld,remoteExploit,privEscalation)","LEAF",1
 351,"execCode(vmDb,root)","OR",0

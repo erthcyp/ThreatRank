@@ -2810,7 +2810,7 @@
 </vertex>
 <vertex>
 <id>18</id>
-<fact>vulExists(vmWeb,'CVE-2006-20001',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2009-2432',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2822,7 +2822,7 @@
 </vertex>
 <vertex>
 <id>20</id>
-<fact>vulExists(vmWeb,'CVE-2009-2432',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2012-6707',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2834,7 +2834,7 @@
 </vertex>
 <vertex>
 <id>22</id>
-<fact>vulExists(vmWeb,'CVE-2012-6707',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2013-5704',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2846,7 +2846,7 @@
 </vertex>
 <vertex>
 <id>24</id>
-<fact>vulExists(vmWeb,'CVE-2013-5704',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2014-8109',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2858,7 +2858,7 @@
 </vertex>
 <vertex>
 <id>26</id>
-<fact>vulExists(vmWeb,'CVE-2014-8109',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2015-3185',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2870,7 +2870,7 @@
 </vertex>
 <vertex>
 <id>28</id>
-<fact>vulExists(vmWeb,'CVE-2015-3185',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2016-0736',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2882,7 +2882,7 @@
 </vertex>
 <vertex>
 <id>30</id>
-<fact>vulExists(vmWeb,'CVE-2016-0736',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2016-10166',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2894,7 +2894,7 @@
 </vertex>
 <vertex>
 <id>32</id>
-<fact>vulExists(vmWeb,'CVE-2016-10166',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2016-5387',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2906,7 +2906,7 @@
 </vertex>
 <vertex>
 <id>34</id>
-<fact>vulExists(vmWeb,'CVE-2016-5387',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2016-7480',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2918,7 +2918,7 @@
 </vertex>
 <vertex>
 <id>36</id>
-<fact>vulExists(vmWeb,'CVE-2016-7480',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2016-8743',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2930,7 +2930,7 @@
 </vertex>
 <vertex>
 <id>38</id>
-<fact>vulExists(vmWeb,'CVE-2016-8743',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-1000600',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2942,7 +2942,7 @@
 </vertex>
 <vertex>
 <id>40</id>
-<fact>vulExists(vmWeb,'CVE-2016-9263',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-14719',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2954,7 +2954,7 @@
 </vertex>
 <vertex>
 <id>42</id>
-<fact>vulExists(vmWeb,'CVE-2017-14718',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-16510',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2966,7 +2966,7 @@
 </vertex>
 <vertex>
 <id>44</id>
-<fact>vulExists(vmWeb,'CVE-2017-16510',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-16642',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2978,7 +2978,7 @@
 </vertex>
 <vertex>
 <id>46</id>
-<fact>vulExists(vmWeb,'CVE-2017-16642',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-17091',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -2990,7 +2990,7 @@
 </vertex>
 <vertex>
 <id>48</id>
-<fact>vulExists(vmWeb,'CVE-2017-17091',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-5493',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3002,7 +3002,7 @@
 </vertex>
 <vertex>
 <id>50</id>
-<fact>vulExists(vmWeb,'CVE-2017-5493',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-5610',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3014,7 +3014,7 @@
 </vertex>
 <vertex>
 <id>52</id>
-<fact>vulExists(vmWeb,'CVE-2017-5610',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-6514',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3026,7 +3026,7 @@
 </vertex>
 <vertex>
 <id>54</id>
-<fact>vulExists(vmWeb,'CVE-2017-6514',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-6816',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3038,7 +3038,7 @@
 </vertex>
 <vertex>
 <id>56</id>
-<fact>vulExists(vmWeb,'CVE-2017-6804',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-7189',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3050,7 +3050,7 @@
 </vertex>
 <vertex>
 <id>58</id>
-<fact>vulExists(vmWeb,'CVE-2017-7189',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-7679',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3062,7 +3062,7 @@
 </vertex>
 <vertex>
 <id>60</id>
-<fact>vulExists(vmWeb,'CVE-2017-7679',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-8295',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3074,7 +3074,7 @@
 </vertex>
 <vertex>
 <id>62</id>
-<fact>vulExists(vmWeb,'CVE-2017-7890',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-8923',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3086,7 +3086,7 @@
 </vertex>
 <vertex>
 <id>64</id>
-<fact>vulExists(vmWeb,'CVE-2017-8295',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-9062',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3098,7 +3098,7 @@
 </vertex>
 <vertex>
 <id>66</id>
-<fact>vulExists(vmWeb,'CVE-2017-8923',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-9224',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3110,7 +3110,7 @@
 </vertex>
 <vertex>
 <id>68</id>
-<fact>vulExists(vmWeb,'CVE-2017-9061',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-9788',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3122,7 +3122,7 @@
 </vertex>
 <vertex>
 <id>70</id>
-<fact>vulExists(vmWeb,'CVE-2017-9788',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2017-9798',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3134,7 +3134,7 @@
 </vertex>
 <vertex>
 <id>72</id>
-<fact>vulExists(vmWeb,'CVE-2017-9798',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-10547',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3146,7 +3146,7 @@
 </vertex>
 <vertex>
 <id>74</id>
-<fact>vulExists(vmWeb,'CVE-2018-10546',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-12895',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3158,7 +3158,7 @@
 </vertex>
 <vertex>
 <id>76</id>
-<fact>vulExists(vmWeb,'CVE-2018-12895',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-1312',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3170,7 +3170,7 @@
 </vertex>
 <vertex>
 <id>78</id>
-<fact>vulExists(vmWeb,'CVE-2018-1312',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-14028',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3182,7 +3182,7 @@
 </vertex>
 <vertex>
 <id>80</id>
-<fact>vulExists(vmWeb,'CVE-2018-14028',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-15132',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3194,7 +3194,7 @@
 </vertex>
 <vertex>
 <id>82</id>
-<fact>vulExists(vmWeb,'CVE-2018-14851',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-17199',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3206,7 +3206,7 @@
 </vertex>
 <vertex>
 <id>84</id>
-<fact>vulExists(vmWeb,'CVE-2018-17199',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-19518',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3218,7 +3218,7 @@
 </vertex>
 <vertex>
 <id>86</id>
-<fact>vulExists(vmWeb,'CVE-2018-19296',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-20147',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3230,7 +3230,7 @@
 </vertex>
 <vertex>
 <id>88</id>
-<fact>vulExists(vmWeb,'CVE-2018-19395',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2018-7584',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3242,7 +3242,7 @@
 </vertex>
 <vertex>
 <id>90</id>
-<fact>vulExists(vmWeb,'CVE-2018-20147',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-0217',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3254,7 +3254,7 @@
 </vertex>
 <vertex>
 <id>92</id>
-<fact>vulExists(vmWeb,'CVE-2018-7584',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-0220',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3266,7 +3266,7 @@
 </vertex>
 <vertex>
 <id>94</id>
-<fact>vulExists(vmWeb,'CVE-2019-0217',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-11043',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3278,7 +3278,7 @@
 </vertex>
 <vertex>
 <id>96</id>
-<fact>vulExists(vmWeb,'CVE-2019-0220',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-11045',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3290,7 +3290,7 @@
 </vertex>
 <vertex>
 <id>98</id>
-<fact>vulExists(vmWeb,'CVE-2019-11043',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-13224',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3302,7 +3302,7 @@
 </vertex>
 <vertex>
 <id>100</id>
-<fact>vulExists(vmWeb,'CVE-2019-11045',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-17567',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3314,7 +3314,7 @@
 </vertex>
 <vertex>
 <id>102</id>
-<fact>vulExists(vmWeb,'CVE-2019-13224',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-17669',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3326,7 +3326,7 @@
 </vertex>
 <vertex>
 <id>104</id>
-<fact>vulExists(vmWeb,'CVE-2019-16773',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-20041',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3338,7 +3338,7 @@
 </vertex>
 <vertex>
 <id>106</id>
-<fact>vulExists(vmWeb,'CVE-2019-17567',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-8942',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3350,7 +3350,7 @@
 </vertex>
 <vertex>
 <id>108</id>
-<fact>vulExists(vmWeb,'CVE-2019-17669',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2019-8943',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3362,7 +3362,7 @@
 </vertex>
 <vertex>
 <id>110</id>
-<fact>vulExists(vmWeb,'CVE-2019-8942',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-11985',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3374,7 +3374,7 @@
 </vertex>
 <vertex>
 <id>112</id>
-<fact>vulExists(vmWeb,'CVE-2019-8943',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-1934',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3386,7 +3386,7 @@
 </vertex>
 <vertex>
 <id>114</id>
-<fact>vulExists(vmWeb,'CVE-2020-11985',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-28032',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3398,7 +3398,7 @@
 </vertex>
 <vertex>
 <id>116</id>
-<fact>vulExists(vmWeb,'CVE-2020-1927',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-35452',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3410,7 +3410,7 @@
 </vertex>
 <vertex>
 <id>118</id>
-<fact>vulExists(vmWeb,'CVE-2020-28032',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-36326',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3422,7 +3422,7 @@
 </vertex>
 <vertex>
 <id>120</id>
-<fact>vulExists(vmWeb,'CVE-2020-35452',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-4050',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3434,7 +3434,7 @@
 </vertex>
 <vertex>
 <id>122</id>
-<fact>vulExists(vmWeb,'CVE-2020-4047',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-7059',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3446,7 +3446,7 @@
 </vertex>
 <vertex>
 <id>124</id>
-<fact>vulExists(vmWeb,'CVE-2020-7059',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-7063',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3458,7 +3458,7 @@
 </vertex>
 <vertex>
 <id>126</id>
-<fact>vulExists(vmWeb,'CVE-2020-7062',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-7064',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3470,7 +3470,7 @@
 </vertex>
 <vertex>
 <id>128</id>
-<fact>vulExists(vmWeb,'CVE-2020-7064',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-7067',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3482,7 +3482,7 @@
 </vertex>
 <vertex>
 <id>130</id>
-<fact>vulExists(vmWeb,'CVE-2020-7067',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-7068',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3494,7 +3494,7 @@
 </vertex>
 <vertex>
 <id>132</id>
-<fact>vulExists(vmWeb,'CVE-2020-7068',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2020-7071',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3506,7 +3506,7 @@
 </vertex>
 <vertex>
 <id>134</id>
-<fact>vulExists(vmWeb,'CVE-2020-7071',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2021-20083',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3518,7 +3518,7 @@
 </vertex>
 <vertex>
 <id>136</id>
-<fact>vulExists(vmWeb,'CVE-2021-20083',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2021-21707',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3530,7 +3530,7 @@
 </vertex>
 <vertex>
 <id>138</id>
-<fact>vulExists(vmWeb,'CVE-2021-21707',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2021-21708',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3542,7 +3542,7 @@
 </vertex>
 <vertex>
 <id>140</id>
-<fact>vulExists(vmWeb,'CVE-2021-21708',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2021-29447',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3554,7 +3554,7 @@
 </vertex>
 <vertex>
 <id>142</id>
-<fact>vulExists(vmWeb,'CVE-2021-29447',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2021-39275',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3566,7 +3566,7 @@
 </vertex>
 <vertex>
 <id>144</id>
-<fact>vulExists(vmWeb,'CVE-2021-34798',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2021-44223',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3578,7 +3578,7 @@
 </vertex>
 <vertex>
 <id>146</id>
-<fact>vulExists(vmWeb,'CVE-2021-44223',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2021-44224',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3590,7 +3590,7 @@
 </vertex>
 <vertex>
 <id>148</id>
-<fact>vulExists(vmWeb,'CVE-2021-44224',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2021-44790',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3602,7 +3602,7 @@
 </vertex>
 <vertex>
 <id>150</id>
-<fact>vulExists(vmWeb,'CVE-2021-44790',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-21661',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3614,7 +3614,7 @@
 </vertex>
 <vertex>
 <id>152</id>
-<fact>vulExists(vmWeb,'CVE-2022-21661',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-22720',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3626,7 +3626,7 @@
 </vertex>
 <vertex>
 <id>154</id>
-<fact>vulExists(vmWeb,'CVE-2022-22719',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-26377',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3638,7 +3638,7 @@
 </vertex>
 <vertex>
 <id>156</id>
-<fact>vulExists(vmWeb,'CVE-2022-26377',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-31625',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3650,7 +3650,7 @@
 </vertex>
 <vertex>
 <id>158</id>
-<fact>vulExists(vmWeb,'CVE-2022-31625',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-31630',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3662,7 +3662,7 @@
 </vertex>
 <vertex>
 <id>160</id>
-<fact>vulExists(vmWeb,'CVE-2022-31630',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-31631',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3674,7 +3674,7 @@
 </vertex>
 <vertex>
 <id>162</id>
-<fact>vulExists(vmWeb,'CVE-2022-31631',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-3590',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3686,7 +3686,7 @@
 </vertex>
 <vertex>
 <id>164</id>
-<fact>vulExists(vmWeb,'CVE-2022-3590',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-36760',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3698,7 +3698,7 @@
 </vertex>
 <vertex>
 <id>166</id>
-<fact>vulExists(vmWeb,'CVE-2022-43497',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2022-43504',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3758,7 +3758,7 @@
 </vertex>
 <vertex>
 <id>176</id>
-<fact>vulExists(vmWeb,'CVE-2023-38000',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2023-3823',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3770,7 +3770,7 @@
 </vertex>
 <vertex>
 <id>178</id>
-<fact>vulExists(vmWeb,'CVE-2023-3823',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2023-38709',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -3782,7 +3782,7 @@
 </vertex>
 <vertex>
 <id>180</id>
-<fact>vulExists(vmWeb,'CVE-2023-38709',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmWeb,'CVE-2023-39999',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4154,7 +4154,7 @@
 </vertex>
 <vertex>
 <id>242</id>
-<fact>vulExists(vmApp,'CVE-2006-20001',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2018-1312',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4166,7 +4166,7 @@
 </vertex>
 <vertex>
 <id>244</id>
-<fact>vulExists(vmApp,'CVE-2018-1312',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2018-17199',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4178,7 +4178,7 @@
 </vertex>
 <vertex>
 <id>246</id>
-<fact>vulExists(vmApp,'CVE-2018-17199',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2019-0217',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4190,7 +4190,7 @@
 </vertex>
 <vertex>
 <id>248</id>
-<fact>vulExists(vmApp,'CVE-2019-0217',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2019-0220',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4202,7 +4202,7 @@
 </vertex>
 <vertex>
 <id>250</id>
-<fact>vulExists(vmApp,'CVE-2019-0220',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2019-10082',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4214,7 +4214,7 @@
 </vertex>
 <vertex>
 <id>252</id>
-<fact>vulExists(vmApp,'CVE-2019-10082',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2019-17567',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4226,7 +4226,7 @@
 </vertex>
 <vertex>
 <id>254</id>
-<fact>vulExists(vmApp,'CVE-2019-17567',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2020-1934',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4238,7 +4238,7 @@
 </vertex>
 <vertex>
 <id>256</id>
-<fact>vulExists(vmApp,'CVE-2020-1927',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2020-35452',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4250,7 +4250,7 @@
 </vertex>
 <vertex>
 <id>258</id>
-<fact>vulExists(vmApp,'CVE-2020-35452',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2021-33193',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4262,7 +4262,7 @@
 </vertex>
 <vertex>
 <id>260</id>
-<fact>vulExists(vmApp,'CVE-2021-33193',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2021-39275',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4274,7 +4274,7 @@
 </vertex>
 <vertex>
 <id>262</id>
-<fact>vulExists(vmApp,'CVE-2021-34798',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2021-44224',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4286,7 +4286,7 @@
 </vertex>
 <vertex>
 <id>264</id>
-<fact>vulExists(vmApp,'CVE-2021-44224',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2021-44790',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4298,7 +4298,7 @@
 </vertex>
 <vertex>
 <id>266</id>
-<fact>vulExists(vmApp,'CVE-2021-44790',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2022-22720',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4310,7 +4310,7 @@
 </vertex>
 <vertex>
 <id>268</id>
-<fact>vulExists(vmApp,'CVE-2022-22719',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2022-26377',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4322,7 +4322,7 @@
 </vertex>
 <vertex>
 <id>270</id>
-<fact>vulExists(vmApp,'CVE-2022-26377',httpd,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmApp,'CVE-2022-36760',httpd,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4490,7 +4490,7 @@
 </vertex>
 <vertex>
 <id>298</id>
-<fact>vulExists(vmDb,'CVE-2019-1547',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2019-1549',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4538,7 +4538,7 @@
 </vertex>
 <vertex>
 <id>306</id>
-<fact>vulExists(vmDb,'CVE-2019-2739',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2019-2819',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4550,7 +4550,7 @@
 </vertex>
 <vertex>
 <id>308</id>
-<fact>vulExists(vmDb,'CVE-2019-2922',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2019-2911',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4562,7 +4562,7 @@
 </vertex>
 <vertex>
 <id>310</id>
-<fact>vulExists(vmDb,'CVE-2019-2974',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2019-2922',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4574,7 +4574,7 @@
 </vertex>
 <vertex>
 <id>312</id>
-<fact>vulExists(vmDb,'CVE-2020-1967',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2020-14559',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4622,7 +4622,7 @@
 </vertex>
 <vertex>
 <id>320</id>
-<fact>vulExists(vmDb,'CVE-2021-3449',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2021-3450',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4646,7 +4646,7 @@
 </vertex>
 <vertex>
 <id>324</id>
-<fact>vulExists(vmDb,'CVE-2022-0778',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2022-1292',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4658,7 +4658,7 @@
 </vertex>
 <vertex>
 <id>326</id>
-<fact>vulExists(vmDb,'CVE-2022-1292',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2022-2097',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4670,7 +4670,7 @@
 </vertex>
 <vertex>
 <id>328</id>
-<fact>vulExists(vmDb,'CVE-2022-2097',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2022-21460',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4730,7 +4730,7 @@
 </vertex>
 <vertex>
 <id>338</id>
-<fact>vulExists(vmDb,'CVE-2023-0215',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2022-43551',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4742,7 +4742,7 @@
 </vertex>
 <vertex>
 <id>340</id>
-<fact>vulExists(vmDb,'CVE-2023-22053',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2023-0465',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4754,7 +4754,7 @@
 </vertex>
 <vertex>
 <id>342</id>
-<fact>vulExists(vmDb,'CVE-2023-2650',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2023-22053',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>
@@ -4790,7 +4790,7 @@
 </vertex>
 <vertex>
 <id>348</id>
-<fact>vulExists(vmDb,'CVE-2025-21577',mysqld,remoteExploit,privEscalation)</fact>
+<fact>vulExists(vmDb,'CVE-2025-30693',mysqld,remoteExploit,privEscalation)</fact>
 <metric>1</metric>
 <type>LEAF</type>
 </vertex>

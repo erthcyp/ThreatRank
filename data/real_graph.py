@@ -18,6 +18,7 @@ conclusion a rounded box. The goal is filled.
 import argparse
 import collections
 import csv
+import json
 import os
 import re
 import subprocess
@@ -34,8 +35,51 @@ def load(graph):
     return V, out
 
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+VUL = re.compile(r"vulExists\(\w+,'?([^,']+)'?,")
+
+
+def strength(V, out, rule):
+    """How strong the vulnerability a rule fires on is, for choosing which one to draw.
+
+    A conclusion such as execCode(vmWeb,...) is reached through every vulnerability that
+    grants it -- 106 alternatives on the web host -- and all of them are the same distance
+    from the goal. Breadth-first search used to draw whichever came first in ARCS.CSV, which
+    put an availability-only CVE in the figure. The figure now draws the alternative with the
+    highest published CVSS base score, then the highest EPSS: the derivation is the same
+    length and equally real, and it is the one a reader would check first.
+    """
+    best = (0.0, 0.0)
+    for p in out.get(rule, []):
+        m = VUL.match(V[p][0])
+        if m:
+            c = m.group(1)
+            cv = (CVSS.get(c) or {}).get("cvss") or {}
+            best = max(best, (float(cv.get("baseScore") or 0), EPSS.get(c, 0.0)))
+    return best
+
+
+def _load_refs():
+    try:
+        CVSS.update(json.load(open(os.path.join(HERE, "cwe_map.json"))))
+    except FileNotFoundError:
+        pass
+    try:
+        lines = (l for l in open(os.path.join(HERE, "epss_lookup.csv")) if not l.startswith("#"))
+        for r in csv.DictReader(lines):
+            EPSS[r["cve"]] = float(r["epss"])
+    except (FileNotFoundError, KeyError, ValueError):
+        pass
+
+
+CVSS, EPSS = {}, {}
+
+
 def backbone(V, out, goal):
-    """Shortest derivation path from the goal down to the attacker's position."""
+    """Shortest derivation path from the goal down to the attacker's position.
+
+    Among equally short paths, the strongest vulnerability is preferred at each rule
+    (see `strength`)."""
     start = next(v for v, (t, _) in V.items() if t.startswith("attackerLocated"))
     q = collections.deque([[goal]])
     seen = {goal}
@@ -43,7 +87,7 @@ def backbone(V, out, goal):
         path = q.popleft()
         if path[-1] == start:
             return path
-        for n in out[path[-1]]:
+        for n in sorted(out[path[-1]], key=lambda a: strength(V, out, a), reverse=True):
             if n not in seen:
                 seen.add(n)
                 q.append(path + [n])
@@ -70,6 +114,7 @@ def main():
     ap.add_argument("-o", "--out", default="figures/fig_real_graph")
     args = ap.parse_args()
 
+    _load_refs()
     V, out = load(args.graph)
     spine = backbone(V, out, args.goal)
     keep = set(spine)

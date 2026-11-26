@@ -56,6 +56,21 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import findings_to_mulval as F2M  # noqa: E402  (the adapter names facts; read its rule, not a copy)
+
+_CVSS = {}
+
+
+def _cvss_map():
+    """The CVE-to-CVSS map the adapter used, loaded once, so fact ids match input.P."""
+    if not _CVSS:
+        try:
+            with open(os.path.join(HERE, "cwe_map.json"), encoding="utf-8") as fh:
+                _CVSS.update(json.load(fh))
+        except FileNotFoundError:
+            pass
+    return _CVSS
 
 # vulExists(host, vulnId, software, range, consequence) as MulVAL prints it back
 VULEXISTS = re.compile(r"^vulExists\(([^,]+),\s*([^,]+),\s*([^,]+),\s*([^,]+),\s*([^)]+)\)$")
@@ -261,7 +276,7 @@ def load_findings(paths, topology):
                 seen.add(key)
                 cves = [c.strip() for c in (r.get("cves") or "").split(";")
                         if c.strip().startswith("CVE-")]
-                vuln_id = cves[0] if cves else f"oid_{r.get('nvt_oid') or 'unknown'}"
+                vuln_id, _ = F2M.vuln_id(r, _cvss_map())
                 rows.append({**r, "atom": atom_of[r["host"]], "vuln_id": vuln_id,
                              "has_cve": bool(cves)})
     return rows

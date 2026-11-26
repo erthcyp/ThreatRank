@@ -2,7 +2,7 @@ rank,host,port,product,tier,cost,findings_closed,known_exploited,risk_removed,cu
 1,172.18.0.110,80/tcp,apache:http_server,patch available,1,37,2,14.7899,1,35,31,29/37,epss 37,openvas,Apache HTTP Server < 2.4.49 Multiple Vulnerabilities - Linux
 2,172.18.0.110,80/tcp,wordpress:wordpress,patch available,1,38,0,11.2545,2,33,37,32/38,epss 38,openvas,WordPress Multiple Vulnerabilities (Jan 2022) - Linux
 3,172.18.0.111,80/tcp,apache:http_server,patch available,1,35,2,11.0044,3,34,23,22/35,epss 35,openvas,Apache HTTP Server < 2.4.49 Multiple Vulnerabilities - Linux
-4,172.18.0.110,80/tcp,php:php,patch available,1,57,1,8.0469,4,44,50,38/57,epss 56+surrogate 1,nessus+openvas,"PHP < 8.1.29, 8.2.x < 8.2.20, 8.3.x < 8.3.8 Multiple Vulnerabilities -"
+4,172.18.0.110,80/tcp,php:php,patch available,1,57,1,9.0817,4,44,50,40/57,epss 56+surrogate 1,nessus+openvas,"PHP < 8.1.29, 8.2.x < 8.2.20, 8.3.x < 8.3.8 Multiple Vulnerabilities -"
 5,172.18.0.112,3306/tcp,oracle:mysql,patch available,1,37,0,5.4490,5,36,21,21/37,epss 37,openvas,Oracle MySQL Server <= 5.7.35 / 8.0 <= 8.0.26 Security Update (cpuoct2
 6,172.18.0.110,80/tcp,php,patch available,1,7,2,2.1348,6,2,2,5/7,surrogate 5+epss 2,nessus+openvas,"PHP < 7.1.33, 7.2.x < 7.2.24, 7.3.x < 7.3.11 RCE Vulnerability - Versi"
 7,172.18.0.112,3306/tcp,oracle:mysql_server,patch available,1,8,0,1.5044,7,8,5,5/8,epss 8,openvas,Oracle MySQL Server <= 5.7.38 / 8.0 <= 8.0.29 Security Update (cpujul2
